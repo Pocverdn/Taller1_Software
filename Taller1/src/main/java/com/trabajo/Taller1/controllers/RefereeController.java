@@ -32,7 +32,7 @@ public class RefereeController {
                 referee.setPhoto(file.getBytes());
             }
             refereeService.createReferee(referee);
-            model.addAttribute("message", "Referee has been created successfully!");
+            model.addAttribute("message", "Referee ha sido creado de manera correcta!");
             return "referees/success";
         } catch (Exception e) {
 

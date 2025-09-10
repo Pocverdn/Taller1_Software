@@ -1,0 +1,5 @@
+Para poder correr este codigo y probar de manera correcta, se deben seguir los siguientes pasos:
+
+Paso 1: Corrrer  ./mvnw spring-boot:run dentro de la carpeta raiz del proyecto Taller1.
+Paso 2: Abrir el navegador y escribir: http://localhost:8080
+Paso 3: Probar las diferentes funcionalidad des programa

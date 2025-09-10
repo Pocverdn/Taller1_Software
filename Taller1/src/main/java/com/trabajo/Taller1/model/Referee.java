@@ -2,6 +2,8 @@ package com.trabajo.Taller1.model;
 
 import jakarta.persistence.*;
 
+import java.util.Base64;
+
 @Entity
 @Table(name = "referee")
 public class Referee {
@@ -25,6 +27,10 @@ public class Referee {
     @Lob
     @Column(name = "photo", columnDefinition = "LONGBLOB")
     private byte[] photo;
+
+    public String getPhotoAsBase64() {
+        return this.photo != null ? Base64.getEncoder().encodeToString(this.photo) : null;
+    }
 
 
     //---------------------Constructor---------------------
